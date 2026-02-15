@@ -72,3 +72,23 @@
   border-top: 1px solid #eee;
   font-weight: bold;
 }
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #ff4757;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.remove-btn:hover {
+  background: rgba(255, 71, 87, 0.1);
+  transform: scale(1.05);
+}
+
+.remove-btn:active {
+  transform: scale(0.95);
+}
